@@ -1,0 +1,14 @@
+# Конфигурация GsNoNameTags
+# Плагин для скрытия nametag'ов над игроками
+# CODED BY RUHILLO/RUILLOYT
+# Включить/выключить плагин
+enable-plugin: true
+
+# Скрывать nametag'и во всех мирах
+hide-in-all-worlds: true
+
+# Список миров, где действует скрытие (работает только если hide-in-all-worlds: false)
+worlds:
+  - world
+  - world_nether
+  - world_the_end

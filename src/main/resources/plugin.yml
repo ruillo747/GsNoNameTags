@@ -1,0 +1,30 @@
+name: GsNoNameTags
+version: '1.1'
+main: ru.gsdev.gsNoNameTags.NoNameTags
+api-version: '1.20'
+author: [RuilloYT/Ruhillo]
+description: Плагин для полного скрытия nametag'ов над игроками
+website: https://t.me/gsdev_official
+commands:
+  nonametags:
+    description: Главная команда плагина
+    usage: /nonametags <reload|toggle>
+    aliases: [nnt, nametags]
+
+permissions:
+  nonametags.reload:
+    description: Позволяет перезагружать конфигурацию
+    default: op
+  nonametags.toggle:
+    description: Позволяет переключать скрытие nametag'ов для себя
+    default: true
+  nonametags.seeall:
+    description: Позволяет видеть nametag'и всех игроков (для модераторов)
+    default: op
+  nonametags.*:
+    description: Все права плагина
+    default: op
+    children:
+      nonametags.reload: true
+      nonametags.toggle: true
+      nonametags.seeall: true
